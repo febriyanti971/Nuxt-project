@@ -1,7 +1,7 @@
 <template>
 <nav class="navbar navbar-expand-sm">
   <div class="container">
-    <a class="navbar-brand" href="#">Logo</a>
+    <a class="navbar-brand"><img src="/asset-icon/logo.svg"></a>
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#collapsibleNavbar">
       <span class="navbar-toggler-icon"></span>
     </button>
@@ -19,33 +19,19 @@
         <li class="nav-item">
           <a class="nav-link" href="#">Volunteer</a>
         </li>  
-                <li class="nav-item">
+        <li class="nav-item">
           <a class="nav-link" href="#">News</a>
         </li>  
-                <li class="nav-item">
-          <a class="nav-link" href="#">Contact Us</a>
+       <li class="nav-item">
+          <a class="nav-link" href="#">Contact us</a>
         </li>  
       </ul>
     </div>
      <div class="d-flex">
-        <button type="button" class="btn btn-outline-dark">Dark</button>
+        <button type="button" class="btn btn-outline-dark">Donate</button>
       </div>
   </div>
 </nav>
 </template>
 
-<style>
-.navbar{
-    padding:27px 134px;
-    background: transparent;
-}
-
-.nav-link {
-    color: #ffff;
-}
-
-.btn-outline-dark {
-    border: 1px solid #ffff;
-    color: #ffff;
-}
-</style>
+<style src="@/assets/css/navbar.css"></style>

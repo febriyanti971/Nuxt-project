@@ -1,0 +1,13 @@
+.navbar{
+    background: transparent;
+}
+
+.nav-link {
+    color: #ffff;
+    font-family: 'Playfair Display';
+}
+
+.btn-outline-dark {
+    border: 1px solid #ffff;
+    color: #ffff;
+}
